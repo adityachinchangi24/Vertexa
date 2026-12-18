@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vertexa</title>
+<style>
+:root{--bg:#0a0d0d;--card:#121817;--ink:#eef5f3;--mut:#9bb0ab;--ac:#49d5a4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;padding:20px;max-width:560px;margin:auto}
+h1{margin:.4em 0 0}p{color:var(--mut)}
+a.card{display:block;background:var(--card);border:2px solid #25322f;border-radius:16px;padding:20px;margin:14px 0;color:var(--ink);text-decoration:none}
+a.card:hover,a.card:focus{border-color:var(--ac)}a.card b{font-size:1.3em;display:block}a.card span{color:var(--mut)}
+.small{font-size:.85em}#warn{display:none;background:#3a2a10;color:#ffd493;padding:10px;border-radius:10px}
+</style></head><body>
+<h1>Vertexa</h1>
+<p>Arm rehab monitoring that keeps your video on your device. Only angle numbers are sent.</p>
+<div id="warn">The demo server is not set up yet. Please ask the team at the stall.</div>
+<a class="card" id="g" href="#"><b>🎮 Play the game</b><span>45-second arm challenge. No sign-up. Allow the camera when asked.</span></a>
+<a class="card" id="a" href="#"><b>🩺 Open the web app</b><span>See the full patient and doctor app.</span></a>
+<p class="small">Prototype for a competition. Not a medical device.</p>
+<script src="config.js"></script>
+<script>
+var u=(window.APP_URL||"").replace(/\/$/,"");
+if(!/^https?:\/\//.test(u)||u.indexOf("PASTE")>-1){document.getElementById("warn").style.display="block"}
+else{document.getElementById("g").href=u+"/game.html";document.getElementById("a").href=u+"/"}
+</script></body></html>
